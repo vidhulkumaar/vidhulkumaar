@@ -1,144 +1,177 @@
-<h1 align="center">Hi 👋, I'm Vidhul Kumaar V</h1>
+# Hi, I'm Vidhulkumar 👋
 
-<h3 align="center">
-Computer Science Engineering Student | AI & ML Enthusiast | Full Stack Developer | Problem Solver
-</h3>
+### 🚀 Aspiring Software Developer | Java | Spring Boot | AI/ML | DevOps
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;AI+%7C+Machine+Learning+%7C+Computer+Vision;Full+Stack+Developer;Always+Learning+Something+New!" />
-</p>
+I'm a Computer Science student passionate about **software development, Artificial Intelligence, backend engineering, and DevOps**.
+
+I enjoy building projects that solve real-world problems and continuously improving my skills through hands-on development.
 
 ---
 
 ## 👨‍💻 About Me
 
-🎓 B.E. Computer Science and Engineering Student
-
-🏫 Dr. N.G.P. Institute of Technology, Coimbatore
-
-💡 Passionate about building AI-powered applications that solve real-world problems.
-
-🌱 Currently exploring
-- Artificial Intelligence
-- Machine Learning
-- Computer Vision
-- Cloud Computing
-- Backend Development
-- System Design
-
-🎯 Goal:
-Become an AI Engineer and build impactful products that improve people's lives.
+* 🎓 Computer Science student
+* 💻 Interested in **Java Backend Development & Software Engineering**
+* 🤖 Exploring **Generative AI, RAG, and Agentic AI**
+* ⚙️ Learning and practicing **DevOps & Cloud technologies**
+* 🌱 Currently improving my skills in **Java, Spring Boot, SQL, DSA and System Design**
+* 🔨 Building projects to gain practical development experience
+* 🎯 Goal: Become a strong **Software Engineer** capable of building scalable and intelligent applications
 
 ---
 
-## 🚀 Tech Stack
+## 🛠️ Tech Stack
 
-### 👨‍💻 Programming Languages
+### 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp,go,javascript,html,css,sql" />
+<img src="https://skillicons.dev/icons?i=java,python,go,dart,html,css" />
 </p>
 
-### 🌐 Web Development
+### 🚀 Backend & Frameworks
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,bootstrap" />
+<img src="https://skillicons.dev/icons?i=spring,flask" />
 </p>
 
-### 🤖 AI / Machine Learning
+* Java
+* Spring Boot
+* REST APIs
+* Python
+* Flask
+
+### 🗄️ Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv,pytorch" />
+<img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb" />
 </p>
 
-Also experienced with
+* MySQL
+* PostgreSQL
+* MongoDB
+* SQL
 
-- YOLOv8
-- MediaPipe
-- Keras
-- NumPy
-- Pandas
-- Scikit-learn
+### 🤖 AI & Machine Learning
 
----
+* Generative AI
+* Retrieval-Augmented Generation (RAG)
+* Agentic AI
+* LLM-based applications
+* Prompt Engineering
+* AI-powered applications
 
-## 🗄 Databases
+### ⚙️ DevOps & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" />
 </p>
 
----
-
-## ☁ Cloud & DevOps
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,vscode" />
-</p>
+* Git & GitHub
+* Docker
+* Linux
+* CI/CD
+* VS Code
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-## 🧠 AutismSense AI
+### 🤖 Agentic RAG Chatbot
 
-AI-powered wearable that predicts sensory overload before meltdowns using physiological signals and edge AI.
+An AI-powered chatbot concept based on **Retrieval-Augmented Generation**, designed to retrieve relevant information from a knowledge base and generate contextual responses using an LLM.
 
-**Tech Stack**
-- Arduino
-- AI
-- Android
-- TensorFlow Lite
-- Snapdragon
+**Tech:** Python • RAG • LLM • Vector Search • AI
+
+🔗 [View Project](https://github.com/vidhulkumaar/AgenticRAG-ChatBot)
 
 ---
 
-## 🛡 SafeNest
+### 🔐 Spring Boot JWT Authentication
 
-Women's Safety Platform featuring
+A backend project demonstrating authentication and authorization using **Spring Boot and JWT**.
 
-- SOS Alert
-- Live Location Sharing
-- Emergency Contacts
-- Secure Authentication
+**Tech:** Java • Spring Boot • REST API • JWT • Security
 
-**Tech Stack**
-
-HTML • CSS • JavaScript • PHP • MySQL
+🔗 [View Project](https://github.com/vidhulkumaar/Spring_Boot_JWT)
 
 ---
 
-## 🤟 Sign Language Translator
+### 👥 User Management System
 
-Real-time sign language recognition using Computer Vision and Deep Learning.
+A backend application built with **Spring Boot** for managing users and implementing REST-based backend functionality.
 
-**Tech Stack**
+**Tech:** Java • Spring Boot • REST API • SQL
 
-OpenCV • TensorFlow • MediaPipe • Python
-
----
-
-## 🚦 Traffic Rule Violation Detection
-
-AI-powered traffic monitoring system using YOLOv8.
-
-Features
-
-- Vehicle Detection
-- Helmet Detection
-- Mobile Usage Detection
-- Traffic Analysis
+🔗 [View Project](https://github.com/vidhulkumaar/UserManagement_using_SpringBoot)
 
 ---
 
-## 📊 GitHub Statistics
+### 🧠 DataPilot AI
+
+An AI-focused project exploring intelligent data interaction and AI-assisted workflows.
+
+**Tech:** Python • AI • Data Processing
+
+🔗 [View Project](https://github.com/vidhulkumaar/DataPilot_AI)
+
+---
+
+### 🧏 Sign Language to Text
+
+A computer vision / AI project focused on converting sign language gestures into text.
+
+**Tech:** Python • AI • Computer Vision
+
+🔗 [View Project](https://github.com/vidhulkumaar/sign-language-to-text)
+
+---
+
+### 🛡️ Safe Sense Neuro AI
+
+An AI-oriented project exploring technology for intelligent safety and assistance.
+
+**Tech:** HTML • AI
+
+🔗 [View Project](https://github.com/vidhulkumaar/Safe_Sense_Neuro_Ai)
+
+---
+
+## 📚 Currently Learning
+
+```text
+Java
+ ├── OOP
+ ├── Collections
+ ├── DSA
+ ├── Exception Handling
+ └── Multithreading
+
+Spring Boot
+ ├── REST APIs
+ ├── Spring Security
+ ├── JWT Authentication
+ └── Database Integration
+
+AI
+ ├── RAG
+ ├── LLMs
+ ├── Agentic AI
+ └── Vector Databases
+
+DevOps
+ ├── Git & GitHub
+ ├── Docker
+ ├── Linux
+ └── CI/CD
+```
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=vidhulkumaar&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vidhulkumaar&layout=compact&theme=tokyonight"/>
-
+  <img src="https://github-readme-stats.vercel.app/api?username=vidhulkumaar&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vidhulkumaar&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
 </p>
 
 ---
@@ -146,86 +179,35 @@ Features
 ## 🔥 GitHub Streak
 
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=vidhulkumaar&theme=tokyonight"/>
-
+  <img src="https://streak-stats.demolab.com?user=vidhulkumaar&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## 🏆 GitHub Trophies
+## 📈 Contribution Graph
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=vidhulkumaar&theme=tokyonight&column=4"/>
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vidhulkumaar&theme=tokyo-night&hide_border=true" />
 </p>
 
 ---
 
-## 📈 Activity Graph
+## 🤝 Let's Connect
 
-<p align="center">
+<p align="left">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vidhulkumaar&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 📜 Certifications
-
-- NPTEL – Introduction to Internet of Things
-- IBM – Python for Data Science, AI & Development
-- Machine Learning 101
-- AWS Cloud Learning
-- Azure AI Learning
-
----
-
-# 🎯 Areas of Interest
-
-- Artificial Intelligence
-- Machine Learning
-- Computer Vision
-- Generative AI
-- Full Stack Development
-- Cloud Computing
-- Internet of Things
-- Edge AI
-
----
-
-## 🤝 Connect With Me
-
-<p>
-
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
+<a href="https://www.linkedin.com/in/vidhulkumaar-vaiyapuri">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/vidhulkumaar">
-<img src="https://skillicons.dev/icons?i=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </p>
 
 ---
 
-<p align="center">
+### 💡 "Build. Learn. Improve. Repeat."
 
-⭐ If you like my work, consider giving a star to my repositories!
-
-</p>
-
----
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=vidhulkumaar&label=Profile%20Views&color=0e75b6&style=flat" />
-
-</p>
+⭐ Feel free to explore my repositories and connect with me!
